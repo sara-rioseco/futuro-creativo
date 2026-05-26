@@ -11,7 +11,7 @@ public class Main {
     static String nombre1 = "Sara";
     static String primerApellido1 = "Rioseco";
     static String segundoApellido1 = "Romero";
-    static String rut1 = "16901339-K";
+    static String rut1 = "12345678-9";
     static int edad1 = 37;
     static String carrera1 = "Analista Programador Computacional";
     static String estadoMatricula1 = "Vigente";
